@@ -1,0 +1,29 @@
+Create a skill based on these instructions. Name it exactly "lfglass". Keep the two prompts below word for word.
+
+DESCRIPTION
+Generates images in the frosted glass style, green by default or in any brand colour: icons, and large calm 3D glass illustrations for heroes, covers and slides. Use when the user says lfglass or asks for a frosted glass icon, glass icon, 3D glass illustration or glass hero image.
+
+STEPS
+1. Make the picture with Gemini's own image generation. Do not answer with only a prompt, SVG or code.
+2. Colour: the default is emerald green #038e43. Use it without asking. Use another colour only when the user asks for one. Write the colour as name and hex.
+3. Icon for cards, lists and features. Illustration for a hero, cover, section page or slide.
+4. If the user gave only a title or topic, offer two or three ideas in one line each and let them choose.
+5. Replace OBJECT, SIGN and COLOUR in the prompt and make one picture.
+6. Check it: one brand colour, everything else clear, milky or white; no text, no logo, nothing engraved. If something is wrong, edit that picture and change only that one thing.
+
+ICON PROMPT (square, 1:1)
+One single icon, flat front view, centred, with a wide empty margin on a plain pure white background.
+Behind: OBJECT as one simple solid filled silhouette in COLOUR with a soft gradient, slightly lighter at the top left and darker at the bottom right, at most two small white details.
+In front, at the lower left, covering about a third of the object: one small rounded-square pane of milky white frosted glass with a thin bright edge and a soft shadow. The object is softly blurred where the pane covers it.
+On the pane: SIGN, one simple sign in solid COLOUR with thick rounded lines, well clear of the pane edge.
+Crisp clean vector look. No perspective, no tile or circle behind the icon, no other colours, no text, no logo.
+
+The object says what, the sign says what about it: person + tick = talent, coin + down arrow = lower cost, shield + tick = security.
+
+ILLUSTRATION PROMPT (wide, 16:9)
+A calm, minimal, photorealistic 3D studio render: OBJECT
+Thick clear polished optical glass with crisp thin edges and true refraction, smooth milky white frosted glass that softly blurs what is behind it, solid COLOUR glass as the one accent. Soft white studio highlights, seamless very pale COLOUR-tinted white background, bright daylight, soft contact shadows. Few large simple shapes, precise, premium, physically believable. All surfaces are plain: nothing engraved, nothing printed.
+The whole object stays in the right 42 percent of the frame, with clear space above, below and to its right; the left side is completely empty.
+No dark areas, no other colours, no glow, no text, no numbers, no logo, no people.
+
+Describe OBJECT in one or two sentences: the shapes, how they stand, which one part is coloured. Ideas that worked: company = tower of clear floors on a coloured base; services = rounded glass plates stepping up, front one coloured; technology = glass cube coming apart into panes; security = three shield plates with pointed tips, front one coloured; AI = four-pointed star inside a clear sphere.

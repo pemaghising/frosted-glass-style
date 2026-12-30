@@ -54,6 +54,8 @@ You need a personal Google account and must be 18 or over. Work and school accou
 4. Click **Create**, then **Upload**, and choose the zip.
 5. Review it and click **Create**.
 
+**No download: install from a chat.** Open [this text](gemini/chat-prompt.txt), copy all of it with the copy button, paste it into a chat at [gemini.google.com](https://gemini.google.com) on a computer, and send. Gemini saves it to your Skills page. This version has no reference pictures and no transparent PNG tool, so the zip gives a closer match.
+
 ## Use it
 
 In Claude Code type `/lfglass`. In the Gemini app type `/` and pick **lfglass**. In other agents, say "use lfglass".
