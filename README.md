@@ -48,7 +48,7 @@ gemini skills install https://github.com/pemaghising/frosted-glass-style
 
 You need a personal Google account and must be 18 or over. Work and school accounts are not supported by Google yet.
 
-1. Download [`lfglass-gemini.zip`](dist/lfglass-gemini.zip) with the download button on that page. Do not unzip it.
+1. **[Download lfglass-gemini.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass-gemini.zip)**. Do not unzip it.
 2. Open [gemini.google.com](https://gemini.google.com) on a computer.
 3. In the sidebar choose **Customize**, then **Skills**. If Customize is hidden, click **More** first.
 4. Click **Create**, then **Upload**, and choose the zip.

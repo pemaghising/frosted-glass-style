@@ -10,3 +10,4 @@ The illustration prompt is in both `references/illustrations.md` and `gemini/app
 Gemini limits: name 64 characters, description 1,024, `SKILL.md` at the top of the zip.
 `docs/` holds the README pictures only.
 This repo is meant for sharing: no private or client details.
+The README download link points to the latest GitHub release: after a new zip, publish a release with `dist/lfglass-gemini.zip` attached under the same file name.
