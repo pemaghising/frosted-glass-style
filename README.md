@@ -20,11 +20,11 @@ Everything is green `#038e43` by default. Name another colour and the whole set 
 
 ![Four glass illustrations: green steps, blue shields, a violet cube and an orange star in a sphere](docs/gallery.jpg)
 
-### Transparent PNG, ready for any page
+### Transparent PNG by default
 
-Ask for "transparent" and the background goes away. The glass stays see-through and the soft shadow stays with it.
+You get one centred object with no background and a soft shadow, ready for any page. Ask for a slide, hero or cover to get a wide picture with room for a headline instead.
 
-![Glass illustrations without a background on white, blue, yellow and pink](docs/transparent.jpg)
+![Glass illustrations without a background on white, dark, blue and yellow](docs/transparent.jpg)
 
 ## Install
 
@@ -44,19 +44,19 @@ Choose your agent when it asks, then start a new session.
 gemini skills install https://github.com/pemaghising/frosted-glass-style
 ```
 
-### Gemini app (makes pictures with Nano Banana, no coding)
+### Gemini app (no coding)
 
-You must be 18 or over. Google offers skills on personal accounts first; work and school accounts may not have them yet.
+You must be 18 or over. Some work and school accounts may not have skills yet.
 
-1. **[Download lfglass-gemini.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass-gemini.zip)**. Do not unzip it.
+1. **[Download SKILL.md](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/SKILL.md)**. Keep that exact file name.
 2. Open [gemini.google.com](https://gemini.google.com) on a computer.
 3. In the sidebar choose **Customize**, then **Skills**. If Customize is hidden, click **More** first.
-4. Click **Create**, then **Upload**, click **files** and choose the zip.
-5. Review it and click **Create**.
+4. Click **Create**, then **Upload**, click **files** and choose `SKILL.md`.
+5. Click **Continue**, review it, and click **Create**.
 
-**Zip refused?** Some accounts only take PDF, CSV, PY, TXT and MD files. Download [SKILL.md](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/SKILL.md) and upload that one file instead. It has the same instructions without the reference pictures.
+Already have an older version? Delete it first. The same file is also in [lfglass-gemini.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass-gemini.zip).
 
-**No download: install from a chat.** Open [this text](gemini/chat-prompt.txt), copy all of it with the copy button, paste it into a chat at [gemini.google.com](https://gemini.google.com) on a computer, and send. Gemini saves it to your Skills page. This version has no reference pictures, so the zip gives a closer match.
+**No download: install from a chat.** Open [this text](gemini/chat-prompt.txt), copy all of it with the copy button, paste it into a Gemini chat on a computer, and send. Gemini saves it to your Skills page.
 
 ## Use it
 
@@ -67,8 +67,8 @@ In Claude Code type `/lfglass`. In the Gemini app type `/` and pick **lfglass**.
 | Ready icons | `/lfglass security, ai and speed icons` |
 | Another colour | `/lfglass all icons in #2563eb as SVG` |
 | A new icon | `/lfglass a new icon: a padlock with a tick` |
-| A hero picture | `/lfglass a hero illustration for "Our services"` |
-| No background | `/lfglass a glass shield in blue, transparent PNG` |
+| A wide picture with room for a headline | `/lfglass a 16:9 hero illustration for "Our services"` |
+| One object, transparent PNG | `/lfglass a glass shield in blue` |
 | Ideas first | `/lfglass give me three ideas for a page about AI` |
 
 ### What each part needs
@@ -77,7 +77,7 @@ In Claude Code type `/lfglass`. In the Gemini app type `/` and pick **lfglass**.
 |---|---|
 | 36 ready icons, recolouring, transparent PNG | [`uv`](https://docs.astral.sh/uv/) on your computer. Free, no AI image tool |
 | New illustrations in a coding agent | An image tool connected to that agent |
-| Pictures in the Gemini app | Nothing else. For a transparent PNG, run `cutout.py` on your computer, see below |
+| Pictures in the Gemini app | Nothing else. Use the download button on the picture: a screenshot loses the transparency |
 
 ## The 36 icons
 
@@ -108,7 +108,7 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 ## Tips
 
 - Use icons on white or a very pale background. On dark pages put them on a light card.
-- Transparent illustrations look best on white, pale or light coloured backgrounds.
+- `cutout.py` removes the background from an older picture. Its glass is fully see-through, so use it on light backgrounds.
 - One illustration per page. More than that and it stops looking special.
 - To fix a picture, ask for one change at a time.
 
@@ -119,7 +119,8 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 | `/lfglass` does not show up | Start a new session |
 | `uv` not found | [Install uv](https://docs.astral.sh/uv/getting-started/installation/), then open a new terminal |
 | The agent writes a prompt but makes no picture | It has no image tool. Use the Gemini app |
-| Gemini says skills with code or scripts are not supported | Download the zip again. Version 1.0 had a script inside, 1.0.1 has none |
+| Gemini shows "Skills: lfglass" but no picture | Send "Generate the picture now." If it keeps happening, delete the skill and install the newest version |
+| Gemini says skills with code or scripts are not supported | You have version 1.0. Delete it and install the newest version |
 | The style looks off in the Gemini app | Attach [`icons-sheet.png`](assets/icons-sheet.png) or [`ref-lens.jpg`](assets/ref-lens.jpg) to the chat and ask again |
 
 Update with `npx skills update lfglass`. Remove with `npx skills remove lfglass`. In the Gemini app, upload the new zip.

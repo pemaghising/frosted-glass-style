@@ -24,14 +24,16 @@ Rejected: engraved lines, circuit patterns, puzzle pieces, glow, rings around ob
 Replace `{COLOUR}` with a plain colour name and hex (default `emerald green #038e43`), `{OBJECT}` with one or two sentences: the shapes, how they stand, which part is coloured. Attach `ref-lens.jpg`, recoloured first when the colour is not green.
 
 ```
-Use the reference only for its material, light, background and calm minimal feeling; do not copy its objects.
-A new picture: {OBJECT}
-Thick clear polished optical glass with crisp thin edges and true refraction, smooth milky white frosted glass that softly blurs what is behind it, solid {COLOUR} glass as the one accent. Soft white studio highlights, seamless very pale {COLOUR}-tinted white background, bright daylight, soft contact shadows. Few large simple shapes, precise, premium, physically believable. All surfaces are plain: nothing engraved, nothing printed.
-The whole object stays in the right 42 percent of the frame, with clear space above, below and to its right; the left side is completely empty.
+Use the reference only for its material, light and calm minimal feeling; do not copy its objects or its background.
+A new picture on a transparent background, as a transparent PNG: {OBJECT}
+Thick clear polished optical glass with crisp thin edges and true refraction, smooth milky white frosted glass that softly blurs what is behind it, solid {COLOUR} glass as the one accent. Soft white studio highlights, bright daylight. The clear and frosted glass is semi-transparent, so whatever is placed behind the picture shows through it. One soft semi-transparent contact shadow under the object. Nothing else: no backdrop, no floor. Few large simple shapes, precise, premium, physically believable. All surfaces are plain: nothing engraved, nothing printed.
+One compact object group, centred, filling about 60 percent of the frame, with empty space on all four sides; its whole soft shadow stays inside the frame.
 No dark areas, no other colours, no glow, no text, no numbers, no logo, no people.
 ```
 
-- Headline elsewhere: change the placement sentence. Single object for a card: square, "floats alone, centred, wide empty margin on all sides".
+- **Default:** square 1:1, transparent PNG straight from the generator. Nano Banana 3 does this in the Gemini app; in the API set `response_format` to `"background": "transparent"` with `"mime_type": "image/png"`. Never write "white background" or "checkerboard" in this prompt.
+- **Check the file:** it must be a PNG with an alpha channel. If the generator cannot do that, ask for a "seamless plain pure white background with soft contact shadows" instead and run `scripts/cutout.py`.
+- **Wide with room for a headline**, only when the user asks for a slide, hero, cover or 16:9: replace the placement sentence with "The whole object stays in the right 42 percent of the frame, with clear space above, below and to its right; the left side is completely empty." and the transparent background with "seamless very pale {COLOUR}-tinted white background with soft contact shadows".
 - "Which one stands out": make the others clear or frosted and only one coloured and taller.
 - Exact shape needed (a logo form): attach a sheet with the reference on the left and the flat shape on the right, and say which half is for what.
 

@@ -42,12 +42,13 @@ Read `references/illustrations.md` for the prompt recipe. Three ways, cheapest f
 2. New object: attach `assets/ref-lens.jpg` (recoloured first when the colour is not green) as the style reference, use the recipe.
 3. One detail is wrong in a good render: edit that render and name the single change.
 
-**Transparent PNG** (no background, shadow kept, for placing on a website or slide):
-`uv run --script S/scripts/cutout.py hero.png --out hero-transparent.png`
+**Default result: one centred object as a transparent PNG** with its soft shadow, to place anywhere. Ask the image tool for the transparent background directly; Nano Banana 3 can do it.
 
-- Make it when the user asks for transparent, no background, or a picture to place anywhere. Icons are already transparent.
-- Render on the normal pale background first, with empty space on all sides, then run the script. Never ask the image tool for a transparent or checkerboard background.
-- The glass is truly see-through: made for white, pale and light coloured backgrounds. On a dark page put it on a light card.
+- Check that the file is a PNG with an alpha channel. If the tool cannot do that, render on plain white with empty space on all sides and run:
+  `uv run --script S/scripts/cutout.py render.png --out transparent.png`
+- The script's glass is fully see-through and suits light backgrounds only. Gemini's own transparent PNG also works on dark pages.
+- Make the wide 16:9 picture with a background and an empty side only when the user asks for a slide, hero, cover or 16:9.
+- Icons from the script are already transparent.
 
 ## Check before showing
 
@@ -55,5 +56,5 @@ Read `references/illustrations.md` for the prompt recipe. Three ways, cheapest f
 - The object explains the title by itself
 - Plain surfaces: nothing engraved, no text, no logo
 - Soft light, one soft shadow, no glow, no dark areas
-- Room for the headline, nothing cramped
+- The whole object and its shadow are inside the frame; in a wide picture, room for the headline
 - Show the picture to the user before placing it
