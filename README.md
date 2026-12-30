@@ -48,14 +48,18 @@ gemini skills install https://github.com/pemaghising/frosted-glass-style
 
 You must be 18 or over. Some work and school accounts may not have skills yet.
 
-1. **[Download SKILL.md](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/SKILL.md)**. Keep that exact file name.
+1. Download one of these. Both contain the same skill, so you only need one:
+
+   | Download | Good to know |
+   |---|---|
+   | **[lfglass.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass.zip)** | Upload it as it is, do not unzip it |
+   | **[SKILL.md](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/SKILL.md)** | Just the single file. Use it if Gemini does not take the zip. Keep the name `SKILL.md`, Gemini needs it |
+
 2. Open [gemini.google.com](https://gemini.google.com) on a computer.
 3. In the sidebar choose **Customize**, then **Skills**. If Customize is hidden, click **More** first.
-4. Click **Create**, then **Upload**, click **files** and choose `SKILL.md`.
+4. Click **Create**, then **Upload**, click **files** and choose the file you downloaded.
 5. Click **Continue**, review it, and click **Create**.
 6. Open a new chat, type **`@lf`**, pick **lfglass** from the list, and add your request, for example `a glass rocket`.
-
-Already have an older version? Delete it first. The same file is also in [lfglass-gemini.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass-gemini.zip).
 
 **No download: install from a chat.** Open [this text](gemini/chat-prompt.txt), copy all of it with the copy button, paste it into a Gemini chat on a computer, and send. Gemini saves it to your Skills page.
 
@@ -126,11 +130,10 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 | `uv` not found | [Install uv](https://docs.astral.sh/uv/getting-started/installation/), then open a new terminal |
 | The agent writes a prompt but makes no picture | It has no image tool. Use the Gemini app |
 | The shadow looks weak or the empty area has smudges | Run `scripts/shadow.py` on the downloaded PNG. Coding agents do this for you |
-| Gemini shows "Skills: lfglass" but no picture | Send "Generate the picture now." If it keeps happening, delete the skill and install the newest version |
-| Gemini says skills with code or scripts are not supported | You have version 1.0. Delete it and install the newest version |
+| Gemini shows "Skills: lfglass" but no picture | Send "Generate the picture now." in the same chat |
 | The style looks off in the Gemini app | Attach [`icons-sheet.png`](assets/icons-sheet.png) or [`ref-lens.jpg`](assets/ref-lens.jpg) to the chat and ask again |
 
-Update with `npx skills update lfglass`. Remove with `npx skills remove lfglass`. In the Gemini app, upload the new zip.
+Update with `npx skills update lfglass`. Remove with `npx skills remove lfglass`. In the Gemini app, delete the skill and upload it again.
 
 ## What is inside
 

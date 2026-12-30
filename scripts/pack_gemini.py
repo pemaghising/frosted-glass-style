@@ -1,7 +1,7 @@
-"""Builds dist/lfglass-gemini.zip, the file people upload in the Gemini app.
+"""Builds dist/lfglass.zip, the file people upload in the Gemini app.
 python scripts/pack_gemini.py"""
 import os, shutil, zipfile
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); out = os.path.join(R, 'dist', 'lfglass-gemini.zip')
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); out = os.path.join(R, 'dist', 'lfglass.zip')
 os.makedirs(os.path.dirname(out), exist_ok=True)
 with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
     # only SKILL.md: scripts are refused on some accounts, and opening extra files uses up Gemini's steps before it draws
