@@ -11,4 +11,4 @@ Never put scripts in the zip: on 2026-12-30 a work Gemini account refused the sk
 Gemini limits: name 64 characters, description 1,024, `SKILL.md` at the top of the zip.
 `docs/` holds the README pictures only.
 This repo is meant for sharing: no private or client details.
-The README download link points to the latest GitHub release: after a new zip, publish a release with `dist/lfglass-gemini.zip` attached under the same file name.
+The README download link points to the latest GitHub release: after a new zip, publish a release with `dist/lfglass-gemini.zip` and `dist/release/single/SKILL.md` attached under the same file names. `dist/release/single/SKILL.md` is a built, uncommitted copy for Gemini accounts that refuse a zip: edit `gemini/app-skill.md` instead.

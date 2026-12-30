@@ -12,7 +12,7 @@ Make the picture with Gemini's own image generation (Nano Banana). Do not answer
 1. **Colour:** the default is `emerald green #038e43`. Use it without asking. Use another colour only when the user asks for one.
 2. **Kind:** icon for cards, lists and features. Illustration for a hero, cover, section page or slide.
 3. **Idea:** the user named an object: use it. They gave only a title or topic: offer two or three ideas in one line each and let them choose.
-4. **Reference:** use the bundled image as the style reference: `icons-sheet.png` for icons, `ref-lens.jpg` for illustrations. If you cannot use the bundled image, generate from the prompt alone and tell the user that attaching it to the chat gives a closer match.
+4. **Reference:** use the bundled image as the style reference: `icons-sheet.png` for icons, `ref-lens.jpg` for illustrations. If there is no bundled image or you cannot use it, leave out every prompt sentence that mentions the reference, its green or the sheet, and generate from the rest. Do not stop or ask for the image.
 5. **Generate** one picture from the prompt below. Fill in every `{...}`. Write the colour as name and hex, for example `royal blue #2563eb`.
 6. **Check** it against the list at the end. If something is wrong, edit that picture and name the single change.
 

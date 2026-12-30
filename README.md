@@ -51,8 +51,10 @@ You must be 18 or over. Google offers skills on personal accounts first; work an
 1. **[Download lfglass-gemini.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass-gemini.zip)**. Do not unzip it.
 2. Open [gemini.google.com](https://gemini.google.com) on a computer.
 3. In the sidebar choose **Customize**, then **Skills**. If Customize is hidden, click **More** first.
-4. Click **Create**, then **Upload**, and choose the zip.
+4. Click **Create**, then **Upload**, click **files** and choose the zip.
 5. Review it and click **Create**.
+
+**Zip refused?** Some accounts only take PDF, CSV, PY, TXT and MD files. Download [SKILL.md](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/SKILL.md) and upload that one file instead. It has the same instructions without the reference pictures.
 
 **No download: install from a chat.** Open [this text](gemini/chat-prompt.txt), copy all of it with the copy button, paste it into a chat at [gemini.google.com](https://gemini.google.com) on a computer, and send. Gemini saves it to your Skills page. This version has no reference pictures, so the zip gives a closer match.
 
