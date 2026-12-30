@@ -14,11 +14,17 @@ npx skills add pemaghising/frosted-glass-style
 |---|---|---|
 | **Look** | One solid object behind one frosted glass pane | Large, calm 3D renders of clear, milky and coloured glass |
 | **Use for** | Cards, lists, features | Heroes, covers, section pages, slides |
-| **You get** | 36 ready icons as PNG or SVG, or a new one | A new picture, or a ready one in your colour |
+| **You get** | 36 ready icons as transparent PNG or SVG, or a new one | A new picture in your colour, with or without a background |
 
 Everything is green `#038e43` by default. Name another colour and the whole set follows it.
 
-![The same icons and illustration in green, blue, purple and orange](docs/colours.jpg)
+![Four glass illustrations: green steps, blue shields, a violet cube and an orange star in a sphere](docs/gallery.jpg)
+
+### Transparent PNG, ready for any page
+
+Ask for "transparent" and the background goes away. The glass stays see-through and the soft shadow stays with it.
+
+![Glass illustrations without a background on white, blue, yellow and pink](docs/transparent.jpg)
 
 ## Install
 
@@ -58,21 +64,16 @@ In Claude Code type `/lfglass`. In the Gemini app type `/` and pick **lfglass**.
 | Another colour | `/lfglass all icons in #2563eb as SVG` |
 | A new icon | `/lfglass a new icon: a padlock with a tick` |
 | A hero picture | `/lfglass a hero illustration for "Our services"` |
+| No background | `/lfglass a glass shield in blue, transparent PNG` |
 | Ideas first | `/lfglass give me three ideas for a page about AI` |
-
-Made with Nano Banana 3 from the prompts in this skill:
-
-| New icon | New illustration |
-|---|---|
-| <img src="docs/example-icon.jpg" width="240" alt="Blue padlock behind a frosted glass pane with a tick"> | <img src="docs/example-hero.jpg" width="480" alt="Three glass shield plates, the front one blue"> |
 
 ### What each part needs
 
 | Task | Needs |
 |---|---|
-| 36 ready icons, recolouring | [`uv`](https://docs.astral.sh/uv/) on your computer. Free, no AI image tool |
+| 36 ready icons, recolouring, transparent PNG | [`uv`](https://docs.astral.sh/uv/) on your computer. Free, no AI image tool |
 | New illustrations in a coding agent | An image tool connected to that agent |
-| Anything in the Gemini app | Nothing else |
+| Pictures in the Gemini app | Nothing else. For a transparent PNG you may need to run the script below on your computer |
 
 ## The 36 icons
 
@@ -95,6 +96,7 @@ cd frosted-glass-style
 uv run --script scripts/icons.py --out icons --svg security ai speed
 uv run --script scripts/icons.py --out icons --color "#2563eb"
 uv run --script scripts/recolor.py assets/ref-steps.jpg --color "#2563eb" --out hero.png
+uv run --script scripts/cutout.py hero.png --out hero-transparent.png
 ```
 
 No icon names means all 36. Add `--size 1024` for larger PNG files.
@@ -102,6 +104,7 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 ## Tips
 
 - Use icons on white or a very pale background. On dark pages put them on a light card.
+- Transparent illustrations look best on white, pale or light coloured backgrounds.
 - One illustration per page. More than that and it stops looking special.
 - To fix a picture, ask for one change at a time.
 
@@ -122,7 +125,7 @@ Update with `npx skills update lfglass`. Remove with `npx skills remove lfglass`
 |---|---|
 | `SKILL.md` | The skill for coding agents |
 | `references/` | How to make a new illustration or icon |
-| `scripts/` | Draw the icons, recolour a render, build the Gemini zip |
+| `scripts/` | Draw the icons, recolour a render, remove its background, build the Gemini zip |
 | `assets/` | Style references |
 | `gemini/app-skill.md` | The Gemini app version. After a change run `python scripts/pack_gemini.py` |
 | `dist/` | The zip for the Gemini app |

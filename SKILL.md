@@ -42,6 +42,13 @@ Read `references/illustrations.md` for the prompt recipe. Three ways, cheapest f
 2. New object: attach `assets/ref-lens.jpg` (recoloured first when the colour is not green) as the style reference, use the recipe.
 3. One detail is wrong in a good render: edit that render and name the single change.
 
+**Transparent PNG** (no background, shadow kept, for placing on a website or slide):
+`uv run --script S/scripts/cutout.py hero.png --out hero-transparent.png`
+
+- Make it when the user asks for transparent, no background, or a picture to place anywhere. Icons are already transparent.
+- Render on the normal pale background first, with empty space on all sides, then run the script. Never ask the image tool for a transparent or checkerboard background.
+- The glass is truly see-through: made for white, pale and light coloured backgrounds. On a dark page put it on a light card.
+
 ## Check before showing
 
 - One solid coloured idea per picture; everything else clear or milky
