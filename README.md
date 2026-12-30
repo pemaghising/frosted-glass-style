@@ -53,6 +53,7 @@ You must be 18 or over. Some work and school accounts may not have skills yet.
 3. In the sidebar choose **Customize**, then **Skills**. If Customize is hidden, click **More** first.
 4. Click **Create**, then **Upload**, click **files** and choose `SKILL.md`.
 5. Click **Continue**, review it, and click **Create**.
+6. Open a new chat, type **`@lf`**, pick **lfglass** from the list, and add your request, for example `a glass rocket`.
 
 Already have an older version? Delete it first. The same file is also in [lfglass-gemini.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass-gemini.zip).
 
@@ -60,7 +61,9 @@ Already have an older version? Delete it first. The same file is also in [lfglas
 
 ## Use it
 
-In Claude Code type `/lfglass`. In the Gemini app type `/` and pick **lfglass**. In other agents, say "use lfglass".
+In Claude Code type `/lfglass`. In the Gemini app type **`@`** (not `/`), pick **lfglass**, then write what you want. In other agents, say "use lfglass".
+
+In the Gemini app, use `@lfglass` in place of `/lfglass` in these examples.
 
 | You want | Ask |
 |---|---|
@@ -118,7 +121,8 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 
 | Problem | Try |
 |---|---|
-| `/lfglass` does not show up | Start a new session |
+| `/lfglass` does not show up in Claude Code | Start a new session |
+| `/` shows nothing in the Gemini app | Type `@` instead. A few accounts may still use `/` |
 | `uv` not found | [Install uv](https://docs.astral.sh/uv/getting-started/installation/), then open a new terminal |
 | The agent writes a prompt but makes no picture | It has no image tool. Use the Gemini app |
 | The shadow looks weak or the empty area has smudges | Run `scripts/shadow.py` on the downloaded PNG. Coding agents do this for you |
