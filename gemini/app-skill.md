@@ -65,9 +65,9 @@ Avoid: engraved lines, circuit patterns, puzzle pieces, glow, rings, many tiny p
 
 When the user asks for a transparent picture or no background: first make the picture with the normal prompt, but centred, with wide empty space on all sides. Never ask the image generator for a transparent or checkerboard background: it paints a fake one.
 
-Then run the bundled `cutout.py` on that picture (`python cutout.py picture.png --out picture-transparent.png`) and give the user the PNG. It keeps the glass see-through and the shadow soft. If you cannot run it here, say so plainly, give the normal picture, and link to https://github.com/pemaghising/frosted-glass-style where the script can be run on a computer.
+Then give the user the picture and say plainly that it still has its pale background. To remove it and keep the see-through glass and soft shadow, they can use the free tool at https://github.com/pemaghising/frosted-glass-style on a computer.
 
-It suits white, pale and light coloured backgrounds, not dark ones.
+The transparent version suits white, pale and light coloured backgrounds, not dark ones.
 
 ## Fix a picture
 

@@ -46,7 +46,7 @@ gemini skills install https://github.com/pemaghising/frosted-glass-style
 
 ### Gemini app (makes pictures with Nano Banana, no coding)
 
-You need a personal Google account and must be 18 or over. Work and school accounts are not supported by Google yet.
+You must be 18 or over. Google offers skills on personal accounts first; work and school accounts may not have them yet.
 
 1. **[Download lfglass-gemini.zip](https://github.com/pemaghising/frosted-glass-style/releases/latest/download/lfglass-gemini.zip)**. Do not unzip it.
 2. Open [gemini.google.com](https://gemini.google.com) on a computer.
@@ -54,7 +54,7 @@ You need a personal Google account and must be 18 or over. Work and school accou
 4. Click **Create**, then **Upload**, and choose the zip.
 5. Review it and click **Create**.
 
-**No download: install from a chat.** Open [this text](gemini/chat-prompt.txt), copy all of it with the copy button, paste it into a chat at [gemini.google.com](https://gemini.google.com) on a computer, and send. Gemini saves it to your Skills page. This version has no reference pictures and no transparent PNG tool, so the zip gives a closer match.
+**No download: install from a chat.** Open [this text](gemini/chat-prompt.txt), copy all of it with the copy button, paste it into a chat at [gemini.google.com](https://gemini.google.com) on a computer, and send. Gemini saves it to your Skills page. This version has no reference pictures, so the zip gives a closer match.
 
 ## Use it
 
@@ -75,7 +75,7 @@ In Claude Code type `/lfglass`. In the Gemini app type `/` and pick **lfglass**.
 |---|---|
 | 36 ready icons, recolouring, transparent PNG | [`uv`](https://docs.astral.sh/uv/) on your computer. Free, no AI image tool |
 | New illustrations in a coding agent | An image tool connected to that agent |
-| Pictures in the Gemini app | Nothing else. For a transparent PNG you may need to run the script below on your computer |
+| Pictures in the Gemini app | Nothing else. For a transparent PNG, run `cutout.py` on your computer, see below |
 
 ## The 36 icons
 
@@ -117,6 +117,7 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 | `/lfglass` does not show up | Start a new session |
 | `uv` not found | [Install uv](https://docs.astral.sh/uv/getting-started/installation/), then open a new terminal |
 | The agent writes a prompt but makes no picture | It has no image tool. Use the Gemini app |
+| Gemini says skills with code or scripts are not supported | Download the zip again. Version 1.0 had a script inside, 1.0.1 has none |
 | The style looks off in the Gemini app | Attach [`icons-sheet.png`](assets/icons-sheet.png) or [`ref-lens.jpg`](assets/ref-lens.jpg) to the chat and ask again |
 
 Update with `npx skills update lfglass`. Remove with `npx skills remove lfglass`. In the Gemini app, upload the new zip.
