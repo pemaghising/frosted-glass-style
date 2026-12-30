@@ -1,0 +1,130 @@
+![lfglass: frosted glass icons and illustrations in your colour](docs/cover.jpg)
+
+# lfglass
+
+A skill that teaches your AI assistant one visual style: frosted glass. Ask in plain words and get icons and 3D illustrations that belong together.
+
+```bash
+npx skills add pemaghising/frosted-glass-style
+```
+
+## What it makes
+
+| | Icons | Illustrations |
+|---|---|---|
+| **Look** | One solid object behind one frosted glass pane | Large, calm 3D renders of clear, milky and coloured glass |
+| **Use for** | Cards, lists, features | Heroes, covers, section pages, slides |
+| **You get** | 36 ready icons as PNG or SVG, or a new one | A new picture, or a ready one in your colour |
+
+Everything is green `#038e43` by default. Name another colour and the whole set follows it.
+
+![The same icons and illustration in green, blue, purple and orange](docs/colours.jpg)
+
+## Install
+
+### Claude Code, Cursor, Codex and other coding agents
+
+You need [Node.js](https://nodejs.org).
+
+```bash
+npx skills add pemaghising/frosted-glass-style
+```
+
+Choose your agent when it asks, then start a new session.
+
+### Gemini CLI
+
+```bash
+gemini skills install https://github.com/pemaghising/frosted-glass-style
+```
+
+### Gemini app (makes pictures with Nano Banana, no coding)
+
+You need a personal Google account and must be 18 or over. Work and school accounts are not supported by Google yet.
+
+1. Download [`lfglass-gemini.zip`](dist/lfglass-gemini.zip) with the download button on that page. Do not unzip it.
+2. Open [gemini.google.com](https://gemini.google.com) on a computer.
+3. In the sidebar choose **Customize**, then **Skills**. If Customize is hidden, click **More** first.
+4. Click **Create**, then **Upload**, and choose the zip.
+5. Review it and click **Create**.
+
+## Use it
+
+In Claude Code type `/lfglass`. In the Gemini app type `/` and pick **lfglass**. In other agents, say "use lfglass".
+
+| You want | Ask |
+|---|---|
+| Ready icons | `/lfglass security, ai and speed icons` |
+| Another colour | `/lfglass all icons in #2563eb as SVG` |
+| A new icon | `/lfglass a new icon: a padlock with a tick` |
+| A hero picture | `/lfglass a hero illustration for "Our services"` |
+| Ideas first | `/lfglass give me three ideas for a page about AI` |
+
+Made with Nano Banana 3 from the prompts in this skill:
+
+| New icon | New illustration |
+|---|---|
+| <img src="docs/example-icon.jpg" width="240" alt="Blue padlock behind a frosted glass pane with a tick"> | <img src="docs/example-hero.jpg" width="480" alt="Three glass shield plates, the front one blue"> |
+
+### What each part needs
+
+| Task | Needs |
+|---|---|
+| 36 ready icons, recolouring | [`uv`](https://docs.astral.sh/uv/) on your computer. Free, no AI image tool |
+| New illustrations in a coding agent | An image tool connected to that agent |
+| Anything in the Gemini app | Nothing else |
+
+## The 36 icons
+
+![All 36 icons](assets/icons-sheet.png)
+
+Names, in the same order:
+
+`design` `app` `data` `datapipe` `talent` `shortage` `method` `culture` `ai`<br>
+`idea` `speed` `ops` `opsgear` `feedback` `team` `layers` `timeline` `copilot`<br>
+`quality` `flexible` `cost` `globe` `code` `health` `bulb` `aiidea` `agile`<br>
+`remote` `voice` `agent` `scan` `consult` `target` `chart` `fund` `security`
+
+### Without an AI assistant
+
+The scripts also work by themselves:
+
+```bash
+git clone https://github.com/pemaghising/frosted-glass-style
+cd frosted-glass-style
+uv run --script scripts/icons.py --out icons --svg security ai speed
+uv run --script scripts/icons.py --out icons --color "#2563eb"
+uv run --script scripts/recolor.py assets/ref-steps.jpg --color "#2563eb" --out hero.png
+```
+
+No icon names means all 36. Add `--size 1024` for larger PNG files.
+
+## Tips
+
+- Use icons on white or a very pale background. On dark pages put them on a light card.
+- One illustration per page. More than that and it stops looking special.
+- To fix a picture, ask for one change at a time.
+
+## If something goes wrong
+
+| Problem | Try |
+|---|---|
+| `/lfglass` does not show up | Start a new session |
+| `uv` not found | [Install uv](https://docs.astral.sh/uv/getting-started/installation/), then open a new terminal |
+| The agent writes a prompt but makes no picture | It has no image tool. Use the Gemini app |
+| The style looks off in the Gemini app | Attach [`icons-sheet.png`](assets/icons-sheet.png) or [`ref-lens.jpg`](assets/ref-lens.jpg) to the chat and ask again |
+
+Update with `npx skills update lfglass`. Remove with `npx skills remove lfglass`. In the Gemini app, upload the new zip.
+
+## What is inside
+
+| Path | What it is |
+|---|---|
+| `SKILL.md` | The skill for coding agents |
+| `references/` | How to make a new illustration or icon |
+| `scripts/` | Draw the icons, recolour a render, build the Gemini zip |
+| `assets/` | Style references |
+| `gemini/app-skill.md` | The Gemini app version. After a change run `python scripts/pack_gemini.py` |
+| `dist/` | The zip for the Gemini app |
+
+Found a problem or want a new icon? [Open an issue](https://github.com/pemaghising/frosted-glass-style/issues).

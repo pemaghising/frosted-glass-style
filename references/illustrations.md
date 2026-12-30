@@ -21,7 +21,7 @@ Write two or three ideas in plain words and let the user choose before rendering
 Rejected: engraved lines, circuit patterns, puzzle pieces, glow, rings around objects, many tiny particles, dark scenes.
 
 ## Prompt
-Replace `{COLOUR}` with a plain colour name and hex, `{OBJECT}` with one or two sentences: the shapes, how they stand, which part is coloured. Attach the recoloured `ref-lens.jpg`.
+Replace `{COLOUR}` with a plain colour name and hex (default `emerald green #038e43`), `{OBJECT}` with one or two sentences: the shapes, how they stand, which part is coloured. Attach `ref-lens.jpg`, recoloured first when the colour is not green.
 
 ```
 Use the reference only for its material, light, background and calm minimal feeling; do not copy its objects.
@@ -39,4 +39,4 @@ No dark areas, no other colours, no glow, no text, no numbers, no logo, no peopl
 Edit the image, one change at a time: "Change only one thing: ... Everything else stays exactly the same: camera, positions, light, background."
 
 ## Generator
-Use the image tool the user names or the project already uses. The approved renders were made with the `gemini-image` skill (`"name@ref.png=idea"`); the user does not want Nano Banana 2.1. Never upload confidential client files.
+Use the image tool the user names or the project already uses. The approved renders were made with Nano Banana 3. Never upload confidential client files.
