@@ -24,7 +24,7 @@ Everything is green `#038e43` by default. Name another colour and the whole set 
 
 You get one centred object with no background and a soft shadow, ready for any page. Ask for a slide, hero or cover to get a wide picture with room for a headline instead.
 
-![Glass illustrations without a background on white, dark, blue and yellow](docs/transparent.jpg)
+![Glass illustrations without a background on white, blue, yellow and dark](docs/transparent.jpg)
 
 ## Install
 
@@ -101,6 +101,7 @@ uv run --script scripts/icons.py --out icons --svg security ai speed
 uv run --script scripts/icons.py --out icons --color "#2563eb"
 uv run --script scripts/recolor.py assets/ref-steps.jpg --color "#2563eb" --out hero.png
 uv run --script scripts/cutout.py hero.png --out hero-transparent.png
+uv run --script scripts/shadow.py gemini-picture.png --out final.png
 ```
 
 No icon names means all 36. Add `--size 1024` for larger PNG files.
@@ -108,6 +109,7 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 ## Tips
 
 - Use icons on white or a very pale background. On dark pages put them on a light card.
+- `shadow.py` gives a transparent PNG a clean, natural shadow. `--strength 0.7` makes it lighter.
 - `cutout.py` removes the background from an older picture. Its glass is fully see-through, so use it on light backgrounds.
 - One illustration per page. More than that and it stops looking special.
 - To fix a picture, ask for one change at a time.
@@ -119,6 +121,7 @@ No icon names means all 36. Add `--size 1024` for larger PNG files.
 | `/lfglass` does not show up | Start a new session |
 | `uv` not found | [Install uv](https://docs.astral.sh/uv/getting-started/installation/), then open a new terminal |
 | The agent writes a prompt but makes no picture | It has no image tool. Use the Gemini app |
+| The shadow looks weak or the empty area has smudges | Run `scripts/shadow.py` on the downloaded PNG. Coding agents do this for you |
 | Gemini shows "Skills: lfglass" but no picture | Send "Generate the picture now." If it keeps happening, delete the skill and install the newest version |
 | Gemini says skills with code or scripts are not supported | You have version 1.0. Delete it and install the newest version |
 | The style looks off in the Gemini app | Attach [`icons-sheet.png`](assets/icons-sheet.png) or [`ref-lens.jpg`](assets/ref-lens.jpg) to the chat and ask again |

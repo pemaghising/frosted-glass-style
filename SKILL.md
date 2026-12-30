@@ -46,7 +46,9 @@ Read `references/illustrations.md` for the prompt recipe. Three ways, cheapest f
 
 - Check that the file is a PNG with an alpha channel. If the tool cannot do that, render on plain white with empty space on all sides and run:
   `uv run --script S/scripts/cutout.py render.png --out transparent.png`
-- The script's glass is fully see-through and suits light backgrounds only. Gemini's own transparent PNG also works on dark pages.
+- Always finish a transparent picture from the image tool with the shadow script. It removes the weak shadow and the smudges and adds one natural shadow on the ground; the object is not changed. Object meant to float: `--no-shadow`. Lighter or stronger: `--strength 0.7`.
+  `uv run --script S/scripts/shadow.py picture.png --out final.png`
+- The cutout script's glass is fully see-through and suits light backgrounds only. Gemini's own transparent PNG also works on dark pages.
 - Make the wide 16:9 picture with a background and an empty side only when the user asks for a slide, hero, cover or 16:9.
 - Icons from the script are already transparent.
 
